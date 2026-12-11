@@ -27,7 +27,10 @@ api.interceptors.response.use(
   (response) => response,
   (error) => {
     if (error.response?.status === 401) {
-      console.error("Authentication failed:", error.response?.data?.message);
+      console.error(
+        "Authentication failed:",
+        error.response?.data?.message
+      );
     }
 
     return Promise.reject(error);
